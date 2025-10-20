@@ -54,11 +54,10 @@ def generate_path(func, func_args, label=None):
     -------
     str : file path
     """
-    if label:
-        file_path = _generate_file_path_from_label(label)
+    if label is not None:
+        return _generate_file_path_from_label(label)
     else:
-        file_path = _generate_file_path_from_func(func, func_args)
-    return file_path
+        return _generate_file_path_from_func(func, func_args)
 
 
 def _generate_file_path_from_label(label):

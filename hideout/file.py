@@ -79,8 +79,4 @@ def _generate_file_path_from_func(func, func_args={}):
 def _get_class_that_defined_method(method):
     class_name = ""
     names = method.__qualname__.split('.')
-    for i, attr in enumerate(names):
-        class_name += "{}".format(attr)
-        if i != len(names) - 1:
-            class_name += "-"
     return class_name
